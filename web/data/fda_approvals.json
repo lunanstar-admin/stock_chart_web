@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:51:06+09:00",
+  "updated": "2026-12-03T16:35:56+09:00",
   "companies": [
     {
       "name_ko": "셀트리온",
@@ -42,9 +42,21 @@
           "latest_suppl_date": "",
           "is_new": false,
           "fda_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761268"
+        },
+        {
+          "app_number": "NDA211283",
+          "app_type": "NDA",
+          "brand_name": "",
+          "generic_name": "",
+          "dosage_form": "",
+          "route": "",
+          "approval_date": "2017-10-23",
+          "latest_suppl_date": "",
+          "is_new": false,
+          "fda_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211283"
         }
       ],
-      "total_approvals": 3,
+      "total_approvals": 4,
       "latest_approval": "2023-10-20",
       "new_count": 0
     },
@@ -182,5 +194,5 @@
   "new_approvals": [],
   "total_companies": 14,
   "total_companies_with_approvals": 1,
-  "total_approvals": 3
+  "total_approvals": 4
 }
