@@ -5,7 +5,21 @@
     <link>https://secomdal.com/blog</link>
     <description>KOSPI·KOSDAQ 종목 분석과 시장 인사이트</description>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:35:13 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:38:07 +0900</lastBuildDate>
+    <item>
+      <title>2026년 12월 31일 시장 주도주·급등주 분석 — 테마와 뉴스로 풀어본 오늘의 시황</title>
+      <link>https://secomdal.com/blog/market-brief-20261231</link>
+      <guid isPermaLink="true">https://secomdal.com/blog/market-brief-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 31일 한국 주식시장 시황 분석 — 급등 주도주: 강원에너지 · 바이넥스 · 뷰노. 오늘의 부각 테마: 반도체 · 금융 · 바이오 · 헬스케어.</description>
+    </item>
+    <item>
+      <title>2026년 12월 31일 외국인 누적 순매수 Top 10 — 주도 매수주</title>
+      <link>https://secomdal.com/blog/daily-foreign-20261231</link>
+      <guid isPermaLink="true">https://secomdal.com/blog/daily-foreign-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 31일 기준 최근 60거래일 외국인 누적 순매수 상위 10 종목 (대형주 200 대상). 셀트리온 · SK · 알테오젠 중심 유입.</description>
+    </item>
     <item>
       <title>2026년 12월 30일 시장 주도주·급등주 분석 — 테마와 뉴스로 풀어본 오늘의 시황</title>
       <link>https://secomdal.com/blog/market-brief-20261230</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://secomdal.com/blog/daily-gainer-20261215</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
       <description>2026년 12월 15일 종가 기준 상승률 상위 10 종목. 상위 3종목은 쿠콘(+30.0%) · 웹케시(+29.9%) · 더즌(+29.9%). 거래량 5만주, 시총 300억 이상 필터 적용.</description>
-    </item>
-    <item>
-      <title>2026년 12월 11일 시장 주도주·급등주 분석 — 테마와 뉴스로 풀어본 오늘의 시황</title>
-      <link>https://secomdal.com/blog/market-brief-20261211</link>
-      <guid isPermaLink="true">https://secomdal.com/blog/market-brief-20261211</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-      <description>2026년 12월 11일 한국 주식시장 시황 분석 — 급등 주도주: 엔키화이트햇 · 인텔리빅스 · 브릴스. 오늘의 부각 테마: AI · 반도체 · 반도체 · 금융.</description>
-    </item>
-    <item>
-      <title>2026년 12월 11일 마켓 랩업 — KOSPI·KOSDAQ 상승/하락 Top 5</title>
-      <link>https://secomdal.com/blog/daily-wrap-20261211</link>
-      <guid isPermaLink="true">https://secomdal.com/blog/daily-wrap-20261211</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-      <description>2026년 12월 11일 장마감 마켓 랩업. KOSPI 상승 482·하락 1888, KOSDAQ 상승 327·하락 1351.</description>
     </item>
   </channel>
 </rss>
