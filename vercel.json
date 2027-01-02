@@ -5,6 +5,10 @@
   "outputDirectory": "web",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/gongsu/:page.html", "destination": "https://everygongsu.com/:page", "permanent": true },
+    { "source": "/gongsu/:path*", "destination": "https://everygongsu.com/:path*", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/data/chart/(.*)",
